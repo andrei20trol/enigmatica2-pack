@@ -1,15 +1,15 @@
 {
   "pack": "Enigmatica 2 (тестовая сборка)",
   "format": 1,
-  "generated": "2026-12-30 02:05:14",
+  "generated": "2026-12-30 02:37:20",
   "folders": [
     "mods",
     "config",
     "scripts",
     "resources"
   ],
-  "total_files": 1093,
-  "total_size": 549098479,
+  "total_files": 1094,
+  "total_size": 551767586,
   "files": [
     {
       "path": "mods/AE2WTLib-1.12.2-1.0.34.jar",
@@ -646,6 +646,12 @@
       "size": 2639587,
       "sha256": "47a2428297213cb3f6b3b75fe1604b002e1f5e4412a2ce77c362bf598e15a877",
       "md5": "9c0606c553fbdf86e2f459c1cc40414d"
+    },
+    {
+      "path": "mods/OptiFine_1.12.2_HD_U_G5.jar",
+      "size": 2669107,
+      "sha256": "3b0006797771feb97f2d0d2908ae7c9a78cefb2e730af1c2e85d08a839ba271e",
+      "md5": "54e561e441192cf009803ae95873c5d0"
     },
     {
       "path": "mods/OreExcavation-1.4.150.jar",
@@ -6570,6 +6576,6 @@
       "md5": "0907e66a49ccb61b8c6d091a340a7925"
     }
   ],
-  "launcher_version": "1.3.1",
-  "launcher_url": "https://github.com/andrei20trol/enigmatica2-pack/releases/download/launcher-v1.3.1/KiberCraft.exe"
+  "launcher_version": "1.3.2",
+  "launcher_url": "https://github.com/andrei20trol/enigmatica2-pack/releases/download/launcher-v1.3.2/KiberCraft.exe"
 }
