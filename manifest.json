@@ -1,7 +1,7 @@
 {
   "pack": "Enigmatica 2 (тестовая сборка)",
   "format": 1,
-  "generated": "2026-12-29 05:57:19",
+  "generated": "2026-12-29 06:05:58",
   "folders": [
     "mods",
     "config",
@@ -6558,6 +6558,6 @@
       "md5": "0907e66a49ccb61b8c6d091a340a7925"
     }
   ],
-  "launcher_version": "1.1.0",
-  "launcher_url": "https://github.com/andrei20trol/enigmatica2-pack/releases/download/launcher-v1.1.0/KiberCraft.exe"
+  "launcher_version": "1.1.1",
+  "launcher_url": "https://github.com/andrei20trol/enigmatica2-pack/releases/download/launcher-v1.1.1/KiberCraft.exe"
 }
