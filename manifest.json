@@ -1,15 +1,15 @@
 {
   "pack": "Enigmatica 2 (тестовая сборка)",
   "format": 1,
-  "generated": "2026-12-29 07:29:08",
+  "generated": "2026-12-30 01:51:34",
   "folders": [
     "mods",
     "config",
     "scripts",
     "resources"
   ],
-  "total_files": 1091,
-  "total_size": 548796535,
+  "total_files": 1093,
+  "total_size": 549098479,
   "files": [
     {
       "path": "mods/AE2WTLib-1.12.2-1.0.34.jar",
@@ -88,6 +88,12 @@
       "size": 155196,
       "sha256": "93f2496bded8f622d31d7b4b634766166c8d52dfca6e21cd9f46c445a468a381",
       "md5": "d36f4d3c0f96e99a9a1ad2e8eeda1fc4"
+    },
+    {
+      "path": "mods/BetterPingDisplay-1.12.2-1.0.jar",
+      "size": 10689,
+      "sha256": "056736f67a1dcc64ca401fe5d55c4f6adfcaa866b3641113529b48847a90b18a",
+      "md5": "0174160b08aa90bc19e8cd3cccc02dd0"
     },
     {
       "path": "mods/BetterQuesting-3.5.329.jar",
@@ -1354,6 +1360,12 @@
       "size": 1400465,
       "sha256": "30976de836d72cf3819338469e3e62c0c6943f5b50a6a2b10221c73909f184d8",
       "md5": "e5fc580c4f69dd2e8b830ef2d814e34f"
+    },
+    {
+      "path": "mods/skinss-plus-2.1.4+1.12.2.jar",
+      "size": 291255,
+      "sha256": "869cb5cbc9655c4693b9c4426786db74d851a27957d3cb564a5a96be8651e434",
+      "md5": "a3d21bca9a5a561f5970d05b1bf03ae0"
     },
     {
       "path": "mods/solcarrot-1.12.2-1.8.4.jar",
@@ -6558,6 +6570,6 @@
       "md5": "0907e66a49ccb61b8c6d091a340a7925"
     }
   ],
-  "launcher_version": "1.2",
-  "launcher_url": "https://github.com/andrei20trol/enigmatica2-pack/releases/download/launcher-v1.2/KiberCraft.exe"
+  "launcher_version": "1.3",
+  "launcher_url": "https://github.com/andrei20trol/enigmatica2-pack/releases/download/launcher-v1.3/KiberCraft.exe"
 }
