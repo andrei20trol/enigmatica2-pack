@@ -1,14 +1,15 @@
 {
   "pack": "Enigmatica 2 (тестовая сборка)",
   "format": 1,
-  "generated": "2026-12-29 04:22:54",
+  "generated": "2026-12-29 04:44:36",
   "folders": [
     "mods",
     "config",
-    "scripts"
+    "scripts",
+    "resources"
   ],
-  "total_files": 1079,
-  "total_size": 546611096,
+  "total_files": 1091,
+  "total_size": 548796535,
   "files": [
     {
       "path": "mods/AE2WTLib-1.12.2-1.0.34.jar",
@@ -6483,6 +6484,78 @@
       "size": 968,
       "sha256": "656b8fff4c8f6129fb3b54ab4aa075f1a791d5de56adad666abc98d12bce8355",
       "md5": "877b83ca2922c07a4e771bc3de76e633"
+    },
+    {
+      "path": "resources/assets/fml/textures/gui/animated_enigmatica.gif",
+      "size": 1718957,
+      "sha256": "10ab8fbf408bf838d7780adebaa4bbe9caf06e2f55e648c88adec33ab759c099",
+      "md5": "e47bb0975f71a39d33b79ab522b6284e"
+    },
+    {
+      "path": "resources/modpack/textures/gui/2.png",
+      "size": 3583,
+      "sha256": "33ab0a327a22beaae705c560fbf0e898778e597461717df31dc86b919bbf0d3b",
+      "md5": "8a52f9b7581e68eb9ea65e8a250e2204"
+    },
+    {
+      "path": "resources/modpack/textures/gui/button1.png",
+      "size": 313,
+      "sha256": "e13ae87dbde67fd81ba0393d49661e3816707d49bac42cc26b86fd32e509c43c",
+      "md5": "d5ef2025403ea812f0ecad69666634d6"
+    },
+    {
+      "path": "resources/modpack/textures/gui/button2.png",
+      "size": 256,
+      "sha256": "be29eeab39935d298d108d8c36f2f05d611a55c008d04b25db0dc3dabba3dfee",
+      "md5": "314d57c007225c462a9d7801735a8789"
+    },
+    {
+      "path": "resources/modpack/textures/gui/enigmatica2.png",
+      "size": 34992,
+      "sha256": "5fb4dd51dd3d40ac4ae4037ed705817e168b6822700d8bed58bf176db928e537",
+      "md5": "684b418a96b144b3bdf0f603b533499d"
+    },
+    {
+      "path": "resources/modpack/textures/gui/image1.png",
+      "size": 1025,
+      "sha256": "bea7ea06d116a6029e5149c8ca9f8475e47e18b16317cbfd5e5d6ac451d15ca1",
+      "md5": "9cad96aaa6065f573bb7ee4b8bf26be5"
+    },
+    {
+      "path": "resources/modpack/textures/panoramas/crag/panorama_0.png",
+      "size": 86182,
+      "sha256": "49b623214ded125d3e44d9a2a27be90ca07cedf379309dffc833708be52a214a",
+      "md5": "5f580c50bc10a790398142dc8ac16656"
+    },
+    {
+      "path": "resources/modpack/textures/panoramas/crag/panorama_1.png",
+      "size": 101394,
+      "sha256": "fc1738d93bb312c68d6a8f2543e262f84d24f0053f867b5cf728187c7b9f4973",
+      "md5": "f48d3d1672d28547d522d125f2c4bf28"
+    },
+    {
+      "path": "resources/modpack/textures/panoramas/crag/panorama_2.png",
+      "size": 51881,
+      "sha256": "30e70417c84f2fa32a3a07bae3a3361105fdd884b3b300f41edcd4d053ba44c6",
+      "md5": "9e253c701e424c0d4a43c9f795add892"
+    },
+    {
+      "path": "resources/modpack/textures/panoramas/crag/panorama_3.png",
+      "size": 42935,
+      "sha256": "ab96ebb7a163ac5b4ea038ea7a5a5c2133e19692c10dc64adc64d3d5583da9d0",
+      "md5": "8f60b02fb341621304c8422b958126c6"
+    },
+    {
+      "path": "resources/modpack/textures/panoramas/crag/panorama_4.png",
+      "size": 6436,
+      "sha256": "13c10512b2fa67cfb500ab2a0b6dacaa1aaf0dd6e3cc37b80d2479fd30104249",
+      "md5": "c779d5a716dddf1f2a6ab1721856c89f"
+    },
+    {
+      "path": "resources/modpack/textures/panoramas/crag/panorama_5.png",
+      "size": 137485,
+      "sha256": "e73bdfc060415c53c0dccfacc9126e1c85e68e60d90d5344d86700c1961b6243",
+      "md5": "0907e66a49ccb61b8c6d091a340a7925"
     }
   ]
 }
