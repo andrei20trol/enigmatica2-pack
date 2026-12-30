@@ -1,7 +1,7 @@
 {
   "pack": "Enigmatica 2 (тестовая сборка)",
   "format": 1,
-  "generated": "2026-12-30 22:46:19",
+  "generated": "2026-12-31 02:17:29",
   "folders": [
     "mods",
     "config",
@@ -9,7 +9,7 @@
     "resources"
   ],
   "total_files": 1099,
-  "total_size": 553307887,
+  "total_size": 555147569,
   "files": [
     {
       "path": "mods/AE2WTLib-1.12.2-1.0.34.jar",
@@ -1207,9 +1207,9 @@
     },
     {
       "path": "mods/kibercraft-core-1.0.0.jar",
-      "size": 796071,
-      "sha256": "1a7f6c307e76343dd1701d8f9689da62b4fd775bb0cf9dd2d6640b2077d74b2d",
-      "md5": "5b2c21769e4cc2f3037da48a2810cdbc"
+      "size": 2635753,
+      "sha256": "6c7ceb71283b84d91cd9e9e23efcf8a19867f711b291ebe3aeb954bb7332fc3c",
+      "md5": "d32ef832c3c3fef80752960cdaa28c99"
     },
     {
       "path": "mods/librarianlib-1.12.2-4.22.jar",
