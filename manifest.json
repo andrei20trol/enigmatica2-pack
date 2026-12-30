@@ -1,7 +1,7 @@
 {
   "pack": "Enigmatica 2 (тестовая сборка)",
   "format": 1,
-  "generated": "2026-12-30 22:44:29",
+  "generated": "2026-12-30 22:46:19",
   "folders": [
     "mods",
     "config",
@@ -9,7 +9,7 @@
     "resources"
   ],
   "total_files": 1099,
-  "total_size": 553308057,
+  "total_size": 553307887,
   "files": [
     {
       "path": "mods/AE2WTLib-1.12.2-1.0.34.jar",
@@ -2443,9 +2443,9 @@
     },
     {
       "path": "config/timecontrol.cfg",
-      "size": 369,
-      "sha256": "36c5c64645b04380ed35f46649850cfba095f11260de82c45678ad7722af797c",
-      "md5": "aca4bac2d446baea87a88e4a23379cec"
+      "size": 199,
+      "sha256": "1bc90d265dca293b1c6a93561dcb6161b1f043cc73e918cacbb59775b84661b8",
+      "md5": "11d2260a486d6eb8bbcb86bd3c0653ec"
     },
     {
       "path": "config/tips.cfg",
