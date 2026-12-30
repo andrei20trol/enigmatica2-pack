@@ -1,15 +1,15 @@
 {
   "pack": "Enigmatica 2 (тестовая сборка)",
   "format": 1,
-  "generated": "2026-12-30 05:17:05",
+  "generated": "2026-12-30 22:44:29",
   "folders": [
     "mods",
     "config",
     "scripts",
     "resources"
   ],
-  "total_files": 1095,
-  "total_size": 552211373,
+  "total_files": 1099,
+  "total_size": 553308057,
   "files": [
     {
       "path": "mods/AE2WTLib-1.12.2-1.0.34.jar",
@@ -1050,6 +1050,12 @@
       "md5": "745af7e16cf7f41594185f28653babde"
     },
     {
+      "path": "mods/dldungeonsjbg-1.14.17-MC1.12.2.jar",
+      "size": 724364,
+      "sha256": "ee9b54c35280c5d9ee70ac50e0c47d5bff51d4c2ac0c10240e2ce54824a9d9c6",
+      "md5": "c5379868793c7aab9180f5bf98eaf5e2"
+    },
+    {
       "path": "mods/engineers_doors-1.12.2-0.9.1.jar",
       "size": 135429,
       "sha256": "64843925d4d45d992ae23fe9595823c257c1e998d2d0606b0abc8c15bf690108",
@@ -1201,9 +1207,9 @@
     },
     {
       "path": "mods/kibercraft-core-1.0.0.jar",
-      "size": 443787,
-      "sha256": "77e8450a0ed2d4ffeb153db1458510d9fb5587e7d400f96e9d3f0a88bfa8384c",
-      "md5": "fdabc16bc9da81280a68b26f0ee7271d"
+      "size": 796071,
+      "sha256": "1a7f6c307e76343dd1701d8f9689da62b4fd775bb0cf9dd2d6640b2077d74b2d",
+      "md5": "5b2c21769e4cc2f3037da48a2810cdbc"
     },
     {
       "path": "mods/librarianlib-1.12.2-4.22.jar",
@@ -1408,6 +1414,12 @@
       "size": 1884011,
       "sha256": "c0d7f101d48df20753aca7eb2df4a70cf26fc432036f56740547a162da06d628",
       "md5": "c8e2c722faee2abe434ba7e788ef51af"
+    },
+    {
+      "path": "mods/timecontrol-1.12.2-1.0.0.0-beta.jar",
+      "size": 19648,
+      "sha256": "24899a5bdabec99e85aa6c4bbac5ebe04679aa56d2717480ec62cbac497a4b36",
+      "md5": "db04b8bd77e2af3c50f6699883c1e546"
     },
     {
       "path": "mods/torchmaster_1.12.2-1.8.4.84.jar",
@@ -2428,6 +2440,12 @@
       "size": 1317,
       "sha256": "f87154cdbd71a93a16aa45b486d36456c3a04249ffe12d489a67521cf3a7d312",
       "md5": "8a4f7493deae6dd4b90a3e0ac5329244"
+    },
+    {
+      "path": "config/timecontrol.cfg",
+      "size": 369,
+      "sha256": "36c5c64645b04380ed35f46649850cfba095f11260de82c45678ad7722af797c",
+      "md5": "aca4bac2d446baea87a88e4a23379cec"
     },
     {
       "path": "config/tips.cfg",
@@ -4900,6 +4918,12 @@
       "size": 1445,
       "sha256": "d2203ce50928acb8c30e9039dda9b355467544044f914d2216f5ce231a8c05f3",
       "md5": "afe136ee58a58ca428c930074d7b932b"
+    },
+    {
+      "path": "config/defaultoptions/optionsof.txt",
+      "size": 19,
+      "sha256": "2fc04273ff7551e928c5f64a14f5d6d39e8229350b094ea199b8c007b15ff984",
+      "md5": "2ad80754e1bed68d40df7a5121e65bc0"
     },
     {
       "path": "config/endercore/cropconfig.json",
